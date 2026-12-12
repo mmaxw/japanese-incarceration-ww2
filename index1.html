@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Necessity or Prejudice</title>
+<meta name="claude:search" content="A multi-page student history website investigating why the United States incarcerated about 120,000 Japanese Americans during World War II. Visitors move between pages on the research question, how sources were chosen, what historians found and where they disagree, links to course themes, and conclusions about social justice. Styled like a 1940s exclusion-order poster with a manila ID tag, a tile map of the ten camps, and a timeline from 1941 to 2018.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ecdc,#15130f);--paper:light-dark(#fffaf0,#1f1c17);--ink:light-dark(#1b1814,#efe7d6);--mute:light-dark(#5d554a,#b5ab99);--line:light-dark(#d8ccb3,#3a352c);--tag:light-dark(#e6d3a6,#5a4a2a);--red:light-dark(#a8231b,#ff6b5e);--deep:#1d1a16;--onDeep:#f3ecdc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.nav a,.k,.lab{font-family:"Archivo Narrow","Arial Narrow",sans-serif}
+h2{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 14px;font-weight:700}
+h3{font-size:22px;line-height:1.15;margin:28px 0 8px;font-weight:700}
+p{margin:0 0 14px;max-width:70ch}a{color:var(--red)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.small{font:13px/1.45 Inter,sans-serif;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:var(--onDeep);padding:34px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero .k{font-size:15px;letter-spacing:.02em;color:#e6c98a;margin-bottom:10px}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.02;margin:0 0 16px;font-weight:700}
+.hero .rq{font-size:clamp(18px,2.2vw,22px);line-height:1.45;border-left:4px solid #ff6b5e;padding-left:14px;margin:0 0 22px;max-width:46ch}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:420px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--red);}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:0}
+.nav a{flex:none;color:#fff;text-decoration:none;font-size:17px;font-weight:600;padding:13px 14px;min-height:44px;border-bottom:4px solid transparent}
+.nav a[aria-current=page]{border-bottom-color:#fff;background:rgba(0,0,0,.18)}
+.nav a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+@media(min-width:900px){.nav .wrap{justify-content:center}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="k">Historical Investigation · World Civilizations II · Mateo Maxwell, Jake Anthony and Emmy Ryan</div>
+      <h1>Necessity or prejudice?</h1>
+      <p class="rq"><strong>Research question:</strong> Was the World War II incarceration of about 120,000 Japanese Americans a response to real military necessity, or to racial prejudice, and who should be held responsible for it?</p>
+    </div>
+    <svg viewBox="0 0 420 330" role="img" aria-label="Illustration of a paper family ID tag tied with string, in front of tar-paper barracks, a guard tower and mountains">
+      <path d="M0 250 L70 170 L120 210 L190 120 L260 200 L320 150 L420 230 L420 330 L0 330Z" fill="#3a342b"/>
+      <path d="M0 270 L90 215 L150 245 L230 190 L300 240 L420 210 L420 330 L0 330Z" fill="#2b2620"/>
+      <g fill="#14110e"><rect x="10" y="262" width="120" height="40"/><polygon points="6,262 70,246 134,262"/><rect x="150" y="270" width="110" height="34"/><polygon points="146,270 205,256 264,270"/></g>
+      <g stroke="#14110e" stroke-width="3" fill="none"><path d="M352 300 L360 214 M388 300 L380 214 M356 260 L384 260"/></g>
+      <rect x="346" y="196" width="48" height="20" fill="#14110e"/><polygon points="342,196 370,180 398,196" fill="#14110e"/>
+      <g stroke="#8a7f6c" stroke-width="1.5"><line x1="0" y1="312" x2="420" y2="312"/><line x1="0" y1="322" x2="420" y2="322"/></g>
+      <g stroke="#8a7f6c" stroke-width="1.5">
+        <path d="M30 308 l6 8 M36 308 l-6 8 M120 308 l6 8 M126 308 l-6 8 M210 308 l6 8 M216 308 l-6 8 M300 308 l6 8 M306 308 l-6 8 M390 308 l6 8 M396 308 l-6 8"/></g>
+      <path d="M210 8 C 200 40, 240 50, 232 70" stroke="#c9b88f" stroke-width="2.5" fill="none"/>
+      <g transform="rotate(-8 230 150)">
+        <path d="M150 78 H310 V222 H150 Z" fill="#e6d3a6"/>
+        <path d="M150 78 L176 52 H284 L310 78Z" fill="#e6d3a6"/>
+        <circle cx="230" cy="66" r="9" fill="#1d1a16"/><circle cx="230" cy="66" r="5" fill="#c9b88f"/>
+        <text x="230" y="108" text-anchor="middle" font-family="Archivo Narrow,Arial Narrow,sans-serif" font-weight="700" font-size="15" fill="#1d1a16">FAMILY NUMBER</text>
+        <text x="230" y="158" text-anchor="middle" font-family="Archivo Narrow,Arial Narrow,sans-serif" font-weight="700" font-size="46" fill="#a8231b">No. 1942</text>
+        <line x1="168" y1="178" x2="292" y2="178" stroke="#1d1a16" stroke-width="1"/>
+        <line x1="168" y1="198" x2="292" y2="198" stroke="#1d1a16" stroke-width="1"/>
+        <text x="230" y="214" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#5d554a">Executive Order 9066 · Feb 19, 1942</text>
+      </g>
+    </svg>
+  </div>
+</header>
+<nav class="nav" aria-label="Site pages"><div class="wrap scroll" id="nav"></div></nav>
+
+<style>
+main section{display:none;padding:40px 0 56px}
+main section.on{display:block}
+.lead{font-size:20px;line-height:1.5;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink);border-bottom:1px solid var(--line);margin:26px 0}
+.stats div{padding:16px 14px 16px 0}
+.stats b{display:block;font:700 clamp(34px,5vw,50px)/1 "Archivo Narrow",sans-serif;color:var(--red)}
+.stats span{font:14px/1.35 Inter,sans-serif;color:var(--mute)}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);padding:20px 22px;margin-bottom:16px}
+.card h3{margin-top:0}
+.next{display:inline-block;margin-top:18px;font:600 17px "Archivo Narrow",sans-serif;background:var(--ink);color:var(--bg);padding:12px 18px;text-decoration:none}
+</style>
+<main>
+
+<!-- PAGE 1 -->
+<section id="question">
+  <div class="wrap">
+    <h2>The question, and why it matters</h2>
+    <p class="lead">On February 19, 1942, ten weeks after Pearl Harbor, President Franklin Roosevelt signed Executive Order 9066. Within months the Army had forced every person of Japanese ancestry off the West Coast and into camps. Most of them were American citizens. None had been charged with a crime.</p>
+    <div class="stats">
+      <div><b>~120,000</b><span>people of Japanese ancestry removed and confined</span></div>
+      <div><b>~2/3</b><span>were U.S. citizens, most born in America</span></div>
+      <div><b>10</b><span>War Relocation Authority camps, mostly in remote desert and swamp land</span></div>
+      <div><b>0</b><span>Japanese Americans convicted of espionage or sabotage during the war</span></div>
+    </div>
+    <div class="two">
+      <div>
+        <h3>Why this question matters to History</h3>
+        <p>The U.S. government said removal was a "military necessity." Forty years later, a government commission concluded it was not. That gap between the official reason and the real one makes this a perfect case for seeing how historians argue from evidence. Scholars dug through archives, found suppressed documents, and changed how the country, and eventually the Supreme Court, understood what happened.</p>
+        <p>It also is not settled history. People still argue over what caused it, who deserves the blame, and even what to call it.</p>
+      </div>
+      <div>
+        <h3>Why our group chose it</h3>
+        <p>In Week 11 we watched <em>And Then They Came for Us</em> and explored <em>The Orange Story</em>, about a grocer named Koji Oshima who has to abandon his store. What stuck with us was how fast it happened and how many ordinary people went along with it. We wanted to know whether the people in charge actually believed it was necessary, or whether "national security" was cover for something else.</p>
+        <p>We also noticed it connects to almost every theme of this course: race as something societies build, what people do with power, and who gets to belong to a nation.</p>
+      </div>
+    </div>
+    <a class="next" href="#sources">Next: how we chose our sources →</a>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0 30px;counter-reset:s}
+.steps div{background:var(--paper);border-top:5px solid var(--red);padding:16px}
+.steps b{display:block;font:700 20px/1.15 "Archivo Narrow",sans-serif;margin-bottom:6px}
+.steps p{font-size:15px;margin:0}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font:15px/1.45 Inter,sans-serif;background:var(--paper)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Archivo Narrow",sans-serif;font-size:16px;border-bottom:2px solid var(--ink)}
+.pill{display:inline-block;font:600 12px Inter,sans-serif;padding:2px 8px;border-radius:99px;background:var(--tag);color:var(--ink);white-space:nowrap}
+</style>
+<section id="sources">
+  <div class="wrap">
+    <h2>How we chose our sources</h2>
+    <p class="lead">We wanted sources that actually disagree with each other, not ten books saying the same thing. So we built our list around the main arguments in the field, and checked that each author was a scholar, a court, or an official body working from primary evidence.</p>
+    <div class="steps">
+      <div><b>Start with the course</b><p>Week 11 materials: <em>And Then They Came for Us</em>, the podcast, <em>The Orange Story</em> archive, and Public Law 503.</p></div>
+      <div><b>Find the official record</b><p>The 1983 commission report <em>Personal Justice Denied</em>, which reviewed thousands of government documents.</p></div>
+      <div><b>Follow the arguments</b><p>We traced who cites whom: Daniels, Irons and Robinson, and then the critics who push back on them.</p></div>
+      <div><b>Test the other side</b><p>We included the main modern defense of the policy, plus the historians' responses, so we could judge the evidence ourselves.</p></div>
+    </div>
+    <h3>Our core sources, and why each made the cut</h3>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Source</th><th>Type</th><th>Why we used it</th></tr></thead>
+      <tbody id="srcRows"></tbody>
+    </table>
+    </div>
+    <p class="small" style="margin-top:12px">Our selection rule: every major position on the findings page had to be backed by at least one scholarly or official source, and every argument had to have its strongest critic included.</p>
+    <a class="next" href="#findings">Next: what the scholars found →</a>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<style>
+.spec{position:relative;margin:30px 0 8px;padding:0 0 4px}
+.spec .bar{height:14px;background:linear-gradient(90deg,#6d6352,var(--red));border-radius:7px}
+.spec .ends{display:flex;justify-content:space-between;font:600 15px "Archivo Narrow",sans-serif;margin-top:8px}
+.marks{position:relative;height:150px;margin-top:-4px}
+.mk{position:absolute;top:0;transform:translateX(-50%);text-align:center;font:13px/1.25 Inter,sans-serif;width:120px}
+.mk::before{content:"";display:block;width:2px;height:var(--h);background:var(--ink);margin:0 auto 4px}
+.mk b{display:block;font-weight:600}
+@media(max-width:600px){.marks{height:auto;display:grid;gap:8px}.mk{position:static;transform:none;width:auto;text-align:left}.mk::before{display:none}}
+.debate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin:16px 0 8px;border:1px solid var(--line)}
+.debate>div{padding:18px 20px;background:var(--paper)}
+.debate>div+div{border-left:1px solid var(--line)}
+.debate .lab{font-weight:700;font-size:16px;color:var(--red);margin-bottom:6px}
+.debate p{font-size:16px}
+@media(max-width:720px){.debate{grid-template-columns:1fr}.debate>div+div{border-left:0;border-top:1px solid var(--line)}}
+.verdict{font:15px/1.5 Inter,sans-serif;border-left:4px solid var(--ink);padding:6px 0 6px 14px;margin:6px 0 30px}
+.hi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin:18px 0}
+.hi>div{background:var(--paper);padding:18px;border:1px solid var(--line)}
+.hi .row{display:flex;align-items:center;gap:10px;margin:8px 0;font:14px Inter,sans-serif}
+.hi .row i{display:block;height:16px;background:var(--red)}
+.hi .row span{flex:none;width:90px}
+@media(max-width:720px){.hi{grid-template-columns:1fr}}
+</style>
+<section id="findings">
+  <div class="wrap">
+    <h2>What the scholars found, and where they disagree</h2>
+    <p class="lead">Historians agree on most of the facts. They split on four questions: why it happened, who is to blame, how much the courts were at fault, and what to call it.</p>
+
+    <h3>Where each source lands on "necessity vs. prejudice"</h3>
+    <div class="spec" aria-label="Spectrum from military necessity to racial prejudice">
+      <div class="bar"></div>
+      <div class="ends"><span>Military necessity</span><span>Racial prejudice</span></div>
+    </div>
+    <div class="marks" id="marks"></div>
+    <p class="small">Our placement, based on each author's main argument.</p>
+
+    <h3>Debate 1: Was it really a military necessity?</h3>
+    <div class="debate">
+      <div><div class="lab">The government then, and its modern defenders</div>
+        <p>General John DeWitt, who ran the West Coast military command, claimed people of Japanese ancestry could not be told apart as loyal or disloyal, so all had to go. In 2004, journalist Michelle Malkin revived this argument in <em>In Defense of Internment</em>, pointing to "MAGIC" cables, decoded Japanese diplomatic messages that mention recruiting spies on the West Coast.</p></div>
+      <div><div class="lab">The commission and most historians</div>
+        <p>The 1983 commission found the order "was not justified by military necessity" and was caused by "race prejudice, war hysteria and a failure of political leadership." Historians Greg Robinson and Eric Muller answered Malkin directly: they found no evidence that the MAGIC cables drove the decision, noted that key decision-makers such as DeWitt had no access to them, and pointed out that the cables never showed Japanese Americans were actually spying.</p></div>
+    </div>
+    <p class="verdict"><strong>Our read:</strong> The evidence strongly favors the commission. The best test is Hawaii. It was closer to Japan and had already been attacked, yet it never had mass removal, because its economy depended on Japanese American workers. If the danger were real, Hawaii would have been the first place to act.</p>
+
+    <div class="hi">
+      <div><b class="lab" style="font-size:18px">Share of the population of Japanese ancestry, 1940</b>
+        <div class="row"><span>Hawaii</span><i style="width:37%"></i>about 37%</div>
+        <div class="row"><span>West Coast</span><i style="width:1.5%"></i>about 1%</div></div>
+      <div><b class="lab" style="font-size:18px">Share of that group removed and confined</b>
+        <div class="row"><span>Hawaii</span><i style="width:1%"></i>about 1%</div>
+        <div class="row"><span>West Coast</span><i style="width:90%"></i>nearly all</div></div>
+    </div>
+    <p class="small">Rounded figures from the 1940 census, as discussed in Daniels and the Densho Encyclopedia. Fewer than 2,000 of Hawaii's roughly 158,000 residents of Japanese ancestry were detained.</p>
+
+    <h3>Debate 2: Who is responsible?</h3>
+    <div class="debate">
+      <div><div class="lab">Blame the military and the climate of fear</div>
+        <p>The older story put the blame on DeWitt, the War Department, and West Coast politicians and farm groups who had pushed anti-Japanese laws for decades. Roosevelt was a distracted wartime president who signed off.</p></div>
+      <div><div class="lab">Blame the President himself</div>
+        <p>Greg Robinson's <em>By Order of the President</em> argues FDR was not a bystander. Back in the 1920s, Roosevelt had written newspaper columns arguing that Japanese immigrants could not be assimilated into American society. Robinson shows that the decision, and the slow pace of ending it, reflected FDR's own racial views.</p></div>
+    </div>
+
+    <h3>Debate 3: Was the Supreme Court tricked, or complicit?</h3>
+    <div class="debate">
+      <div><div class="lab">The Court was deceived</div>
+        <p>In <em>Justice at War</em> (1983), Peter Irons found that government lawyers hid reports, including one from Naval Intelligence, saying Japanese Americans were not a threat. That evidence let Fred Korematsu reopen his case, and a federal judge vacated his conviction in 1983.</p></div>
+      <div><div class="lab">The Court went along with it</div>
+        <p>Law professor Jerry Kang argues the "duped Court" story is too comforting. The justices had plenty of reason to doubt the government and chose not to look. In his view the Court was a full participant. The Court itself finally repudiated <em>Korematsu</em> in <em>Trump v. Hawaii</em> (2018), calling it "gravely wrong the day it was decided."</p></div>
+    </div>
+
+    <h3>Debate 4: Even the name is contested</h3>
+    <div class="debate">
+      <div><div class="lab">"Internment" and "relocation"</div>
+        <p>These are the words most textbooks and the government used, including the commission's own name. They are familiar and avoid confusion with Nazi death camps.</p></div>
+      <div><div class="lab">"Incarceration" and "concentration camps"</div>
+        <p>Historian Roger Daniels and researcher Aiko Herzig-Yoshinaga argue "internment" legally means detaining enemy <em>aliens</em>, and most of the people held were citizens. Roosevelt himself called them concentration camps. Densho and the National Park Service now favor "incarceration," which is why we use it on this site, while keeping "internment" where the course or a source uses it.</p></div>
+    </div>
+    <a class="next" href="#themes">Next: how this connects to our class →</a>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<style>
+.map{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;max-width:560px}
+.st{aspect-ratio:1;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;font:600 13px Inter,sans-serif;position:relative;padding:2px;text-align:center}
+.st.ex{background:var(--red);color:#fff;border-color:var(--red)}
+.st.c{background:var(--tag)}
+.st small{font:11px/1.15 Inter,sans-serif}
+.st.blank{visibility:hidden}
+.mapkey{display:flex;gap:18px;flex-wrap:wrap;font:14px Inter,sans-serif;margin:12px 0 0}
+.mapkey i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px}
+.camps{font:14px/1.4 Inter,sans-serif}
+.camps .row{display:grid;grid-template-columns:110px minmax(0,1fr) 62px;gap:8px;align-items:center;margin:5px 0}
+.camps i{display:block;height:12px;background:var(--ink)}
+.tl{border-left:3px solid var(--ink);margin:16px 0 0 6px;padding-left:20px}
+.tl div{position:relative;margin:0 0 16px}
+.tl div::before{content:"";position:absolute;left:-28px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+.tl b{font:700 18px "Archivo Narrow",sans-serif;margin-right:8px}
+.theme{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.theme .card{margin:0}
+.theme .wk{font:600 13px Inter,sans-serif;color:var(--red)}
+@media(max-width:900px){.theme{grid-template-columns:1fr}}
+</style>
+<section id="themes">
+  <div class="wrap">
+    <h2>Connecting the findings to our course</h2>
+    <p class="lead">Incarceration was not a strange one-time event. It follows patterns we studied all semester: race built through law, people using power against outsiders, and arguments over who belongs to the nation.</p>
+    <div class="two">
+      <div>
+        <h3>Where people were sent</h3>
+        <div class="map" id="map"></div>
+        <div class="mapkey"><span><i style="background:var(--red)"></i>Exclusion zone (whole or part of state)</span><span><i style="background:var(--tag)"></i>State with a WRA camp</span></div>
+      </div>
+      <div>
+        <h3>The ten camps at their peak</h3>
+        <div class="camps" id="camps"></div>
+        <p class="small">Approximate peak populations, War Relocation Authority figures as reported by Densho.</p>
+      </div>
+    </div>
+
+    <h3>Course themes in this story</h3>
+    <div class="theme">
+      <div class="card"><div class="wk">Weeks 4 and 6 · Race as a social construct</div><h3>Race written into law</h3><p>Our module on Bacon's Rebellion, Elizabeth Key and Franz Boas showed that race is built through laws and policies, not biology. EO 9066 did the same thing: ancestry alone decided who lost their freedom, while German and Italian Americans were judged one person at a time.</p></div>
+      <div class="card"><div class="wk">Weeks 8 and 11 · Power and oppression</div><h3>Why the powerful turn on outsiders</h3><p>In our Big Essential Questions we asked why people oppress each other once they gain power. Here, fear after Pearl Harbor gave cover to people who had wanted Japanese Americans gone for years, including farm groups who stood to take over their land and businesses.</p></div>
+      <div class="card"><div class="wk">Week 8 · Ethnic vs. civic nationalism</div><h3>Who belongs to the nation?</h3><p>Like the Meyer vs. Riesser debate over who counts as German, the camps asked whether being American is about citizenship and loyalty (civic) or about ancestry (ethnic). The government chose ancestry, even for citizens born in the U.S.</p></div>
+      <div class="card"><div class="wk">Weeks 10 and 12 · Mass atrocity and terminology</div><h3>Naming it carefully</h3><p>After studying the Armenian Genocide and the Holocaust, we can see why words matter. American camps were not death camps, but they were built to hold a whole people without trial. Using accurate words is part of telling the truth.</p></div>
+      <div class="card"><div class="wk">Week 11 · Underrepresented voices</div><h3>Resistance from inside</h3><p>Fred Korematsu, Gordon Hirabayashi and Minoru Yasui challenged the orders in court. At Heart Mountain, some young men refused the draft until their families were freed, while others joined the 442nd, one of the most decorated units of the war. Historian Eric Muller shows both were forms of standing up.</p></div>
+      <div class="card"><div class="wk">Week 15 · Allies and co-conspirators</div><h3>Who stood with them?</h3><p>Dr. Bettina Love's idea of "co-conspirators" fits people like Ralph Lazo, a Mexican American teenager who voluntarily went to Manzanar to stay with his Japanese American friends. Most neighbors stayed silent. A few took real risks.</p></div>
+    </div>
+
+    <h3>From order to apology</h3>
+    <div class="tl" id="tl"></div>
+    <a class="next" href="#insights">Next: what we concluded →</a>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<style>
+.big{background:var(--deep);color:var(--onDeep);padding:28px;margin:10px 0 26px}
+.big p{font-size:21px;line-height:1.5;margin:0;max-width:60ch}
+.big .lab{color:#e6c98a;font-weight:700;font-size:16px;margin-bottom:8px}
+.ins{counter-reset:i;display:grid;gap:12px;margin:14px 0 26px}
+.ins div{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:start}
+.ins div::before{counter-increment:i;content:counter(i);font:700 30px/1 "Archivo Narrow",sans-serif;color:var(--red)}
+.ins p{margin:0}
+.sj{border:3px solid var(--red);padding:22px;background:var(--paper);margin:12px 0 26px}
+.sj h3{margin-top:0;color:var(--red)}
+</style>
+<section id="insights">
+  <div class="wrap">
+    <h2>What we learned</h2>
+    <div class="big"><div class="lab">Our answer to the research question</div>
+      <p>The incarceration was not a military necessity. It came from decades of anti-Asian racism that wartime fear turned into policy, and responsibility runs all the way up: from DeWitt and the War Department, to President Roosevelt, to a Supreme Court that chose not to question it.</p></div>
+
+    <h3>Major insights from the literature and course materials</h3>
+    <div class="ins">
+      <div><p><strong>The official reason fell apart under evidence.</strong> The government's own intelligence reports said Japanese Americans were not a threat, and lawyers hid them from the Court. Hawaii shows the policy was never really about danger.</p></div>
+      <div><p><strong>Blame is shared, and it reaches the top.</strong> Robinson shows FDR's own views shaped the order, and Kang shows the Court was not just fooled. Laws like this need many people to say yes.</p></div>
+      <div><p><strong>Scholars still argue, but not equally.</strong> The "necessity" defense still exists, but historians who checked its sources found it does not hold up. Disagreement does not mean both sides have equal evidence.</p></div>
+      <div><p><strong>Words shape memory.</strong> Calling it "relocation" made it sound like a moving service. The fight over terms shows history is also about who gets to tell the story.</p></div>
+      <div><p><strong>The country can admit wrong, slowly.</strong> It took 46 years for an official apology and $20,000 for each survivor, and 76 years for the Supreme Court to reject <em>Korematsu</em>.</p></div>
+    </div>
+
+    <h3>Our personal insights as a group</h3>
+    <p>Going in, a lot of us assumed this was a panic decision made in a few scary weeks. What surprised us was how much of it was planned, how much evidence the government had that it wasn't needed, and how many people knew. That changed how we think about "national security" arguments in general: the label can be real, but it can also be a cover, and the only way to tell is to ask for the evidence.</p>
+    <p>We also kept thinking about the ordinary people in <em>The Orange Story</em> who had about a week to sell everything. History usually focuses on presidents and generals, but the real cost landed on families who did nothing wrong.</p>
+
+    <div class="sj">
+      <h3>How our topic connects to social justice</h3>
+      <p><strong>Equal protection.</strong> The incarceration is one of the clearest cases in U.S. history of a government stripping citizens of rights because of race. It shows why due process has to apply to everyone, especially when people are afraid.</p>
+      <p><strong>Repair and redress.</strong> The Civil Liberties Act of 1988 apologized and paid reparations. It was won by Japanese American activists who organized for years, and it is a real example of a country trying to repair harm.</p>
+      <p><strong>It keeps coming back.</strong> <em>And Then They Came for Us</em> follows survivors speaking out against a proposed Muslim registry and the 2017 travel ban. They saw the same pattern: treating a whole group as suspect because of who they are. Japanese American groups have since spoken up for other communities, which is what being a co-conspirator looks like in practice.</p>
+    </div>
+
+    <h3>Where this analysis could go next</h3>
+    <div class="ins">
+      <div><p><strong>Compare countries.</strong> Canada, Mexico and Peru also removed people of Japanese ancestry, and Peru sent some to U.S. camps. Was this a hemisphere-wide policy?</p></div>
+      <div><p><strong>Follow the money.</strong> The commission estimated losses at $810 million to $2 billion in 1983 dollars. Who ended up with the land and businesses?</p></div>
+      <div><p><strong>Use more first-person sources.</strong> Densho has hundreds of video interviews with survivors. A future project could center their voices over the officials'.</p></div>
+      <div><p><strong>Test it against today.</strong> How do courts weigh "national security" claims now, and did <em>Trump v. Hawaii</em> really break from <em>Korematsu</em>, as Justice Sotomayor's dissent questioned?</p></div>
+    </div>
+    <a class="next" href="#references">Next: references →</a>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<style>
+.refs{padding-left:0;list-style:none;max-width:80ch}
+.refs li{padding:10px 0 10px 2em;text-indent:-2em;border-bottom:1px solid var(--line);font-size:16px}
+</style>
+<section id="references">
+  <div class="wrap">
+    <h2>References</h2>
+    <ul class="refs" id="refs"></ul>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);color:#b5ab99;padding:22px 0;font:14px Inter,sans-serif}
+</style>
+<footer><div class="wrap"><strong style="color:#f3ecdc">By Mateo Maxwell, Jake Anthony, and Emmy Ryan.</strong> HIS 1011 World Civilizations II · Point Loma Nazarene University · Fall 2026 · Historical Investigation group project. Illustrations and charts made by our group from the sources listed.</div></footer>
+
+<script>
+{
+const pages=[["question","1 · The question"],["sources","2 · Sources"],["findings","3 · Findings"],["themes","4 · Course themes"],["insights","5 · Insights"],["references","References"]];
+const nav=document.getElementById('nav');
+nav.innerHTML=pages.map(([id,t])=>`<a href="#${id}">${t}</a>`).join('');
+const show=()=>{const h=location.hash.slice(1);const id=pages.some(p=>p[0]===h)?h:'question';
+  document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));
+  nav.querySelectorAll('a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+id)&&a.setAttribute('aria-current','page'));
+  if(h)document.querySelector('.nav').scrollIntoView({block:'start'});};
+window.addEventListener('hashchange',show);show();
+
+const src=[
+["<em>Personal Justice Denied</em>, Commission on Wartime Relocation and Internment of Civilians (1982–83)","Official government report","The main official verdict. Reviewed the full archival record and concluded the policy was not a military necessity."],
+["Roger Daniels, <em>Prisoners Without Trial</em> (1993)","Scholarly book","Leading historian of the topic. Gives the long history of West Coast anti-Japanese racism and argues for accurate terms."],
+["Peter Irons, <em>Justice at War</em> (1983)","Scholarly book (legal history)","Uncovered the suppressed evidence that reopened the Korematsu, Hirabayashi and Yasui cases."],
+["Greg Robinson, <em>By Order of the President</em> (2001)","Scholarly book","Shifts responsibility onto FDR personally, using his own writings."],
+["Michelle Malkin, <em>In Defense of Internment</em> (2004)","Popular book (dissenting view)","The best-known modern case that the policy was justified. Included so we could test the other side fairly."],
+["Greg Robinson, \"The McCloy Memo\" (2005); Eric Muller, HNN essays (2004)","Scholarly articles","Historians' detailed responses to Malkin's use of the MAGIC cables."],
+["Jerry Kang, \"Denying Prejudice\" (2004)","Law review article","Challenges the idea that the Supreme Court was simply fooled."],
+["Eric Muller, <em>Free to Die for Their Country</em> (2001)","Scholarly book","Tells the story of the Heart Mountain draft resisters and complicates the idea of 'loyal' vs. 'disloyal.'"],
+["Densho terminology guide; National Park Service terminology article","Archive / public history","How museums and parks now name these events, and why."],
+["<em>Korematsu v. United States</em> (1944); <em>Trump v. Hawaii</em> (2018)","Court decisions (primary)","The original ruling and the Court's later repudiation of it."],
+["<em>And Then They Came for Us</em> (2017); <em>The Orange Story</em>; Week 11 podcast","Course materials","Our starting point, and the link between 1942 and today."]];
+document.getElementById('srcRows').innerHTML=src.map(r=>`<tr><td>${r[0]}</td><td><span class="pill">${r[1]}</span></td><td>${r[2]}</td></tr>`).join('');
+
+const mk=[[10,"Malkin (2004)","MAGIC cables justified it",28],[30,"DeWitt (1942–43)","Official Army view",98],[74,"Irons (1983)","Evidence hidden",28],[84,"CWRIC (1983)","Prejudice, hysteria, failed leadership",98],[93,"Daniels · Robinson · Kang","Racism at every level",28]];
+document.getElementById('marks').innerHTML=mk.map(m=>`<div class="mk" style="left:${m[0]}%;--h:${m[3]}px"><b>${m[1]}</b>${m[2]}</div>`).join('');
+
+const grid=[["WA",0,0,"ex"],["ID",1,0,"c","Minidoka"],["MT",2,0],["OR",0,1,"ex"],["NV",1,1],["WY",2,1,"c","Heart Mtn"],["CA",0,2,"ex","Manzanar, Tule Lake"],["UT",1,2,"c","Topaz"],["CO",2,2,"c","Amache"],["NE",3,2],["AZ",1,3,"ex","Poston, Gila River"],["NM",2,3],["KS",3,3],["MO",4,3],["OK",3,4],["AR",4,4,"c","Rohwer, Jerome"],["TX",3,5]];
+const cells=[];for(let r=0;r<6;r++)for(let c=0;c<6;c++){const s=grid.find(g=>g[1]===c&&g[2]===r);cells.push(s?`<div class="st ${s[3]||''}">${s[0]}${s[4]?`<small>${s[4]}</small>`:''}</div>`:'<div class="st blank"></div>');}
+document.getElementById('map').innerHTML=cells.join('');
+
+const camps=[["Tule Lake, CA",18800],["Poston, AZ",17800],["Gila River, AZ",13300],["Heart Mountain, WY",10800],["Manzanar, CA",10000],["Minidoka, ID",9400],["Jerome, AR",8500],["Rohwer, AR",8500],["Topaz, UT",8100],["Amache, CO",7300]];
+document.getElementById('camps').innerHTML=camps.map(c=>`<div class="row"><span>${c[0]}</span><i style="width:${c[1]/188}%"></i><span>~${c[1].toLocaleString()}</span></div>`).join('');
+
+const tl=[["Dec 1941","Japan attacks Pearl Harbor. The FBI arrests Issei community leaders within days."],["Feb 1942","Roosevelt signs Executive Order 9066."],["Mar 1942","Congress passes Public Law 503, making it a crime to disobey the military's orders."],["Spring 1942","Exclusion orders posted. Families get days to sell homes and businesses, then report with only what they can carry."],["1943","A loyalty questionnaire splits families. Tule Lake becomes a segregation center."],["Dec 1944","<em>Korematsu</em> upholds the exclusion. The same day, <em>Ex parte Endo</em> rules loyal citizens cannot be held."],["1946","The last WRA camp, Tule Lake, closes."],["1983","<em>Personal Justice Denied</em> is published. Korematsu's conviction is vacated."],["1988","President Reagan signs the Civil Liberties Act: an apology and $20,000 for each survivor."],["2018","<em>Trump v. Hawaii</em>: the Supreme Court calls <em>Korematsu</em> \"gravely wrong.\""]];
+document.getElementById('tl').innerHTML=tl.map(t=>`<div><b>${t[0]}</b>${t[1]}</div>`).join('');
+
+const refs=["Commission on Wartime Relocation and Internment of Civilians. <em>Personal Justice Denied</em>. Washington, DC: Government Printing Office, 1982–83. Reprint, Seattle: University of Washington Press, 1997.",
+"Daniels, Roger. <em>Prisoners Without Trial: Japanese Americans in World War II</em>. New York: Hill and Wang, 1993.",
+"Daniels, Roger. \"Words Do Matter: A Note on Inappropriate Terminology and the Incarceration of the Japanese Americans.\" In <em>Nikkei in the Pacific Northwest</em>, edited by Louis Fiset and Gail Nomura. Seattle: University of Washington Press, 2005.",
+"Densho. \"Terminology.\" densho.org/terminology.",
+"Ginzberg, Abby, and Ken Schneider, dirs. <em>And Then They Came for Us</em>. Documentary, 2017.",
+"Herzig-Yoshinaga, Aiko. \"Words Can Lie or Clarify: Terminology of the World War II Incarceration of Japanese Americans.\" 2009, rev. 2010. National Park Service.",
+"Irons, Peter. <em>Justice at War: The Story of the Japanese American Internment Cases</em>. New York: Oxford University Press, 1983.",
+"Kang, Jerry. \"Denying Prejudice: Internment, Redress, and Denial.\" <em>UCLA Law Review</em> 51 (2004): 933.",
+"<em>Korematsu v. United States</em>, 323 U.S. 214 (1944).",
+"Malkin, Michelle. <em>In Defense of Internment: The Case for \"Racial Profiling\" in World War II and the War on Terror</em>. Washington, DC: Regnery, 2004.",
+"Muller, Eric L. <em>Free to Die for Their Country: The Story of the Japanese American Draft Resisters in World War II</em>. Chicago: University of Chicago Press, 2001.",
+"Muller, Eric L. \"So Let Me Get This Straight: Michelle Malkin Claims to Have Rewritten the History of Japanese Internment in Just 16 Months?\" History News Network, 2004.",
+"National Park Service. \"Terminology and the Mass Incarceration of Japanese Americans during World War II.\" 2021.",
+"Robinson, Greg. <em>By Order of the President: FDR and the Internment of Japanese Americans</em>. Cambridge, MA: Harvard University Press, 2001.",
+"Robinson, Greg. \"The McCloy Memo: A New Look at Japanese American Internment.\" <em>The Asia-Pacific Journal: Japan Focus</em> 3, no. 9 (2005).",
+"<em>The Orange Story</em>. Short film and archival resource. Course material, HIS 1011, Week 11.",
+"<em>Trump v. Hawaii</em>, 585 U.S. 667 (2018)."];
+document.getElementById('refs').innerHTML=refs.map(r=>`<li>${r}</li>`).join('');
+}
+</script>
+</body>
+</html>
